@@ -1,0 +1,2 @@
+dawg name => "Ned"
+bai iprint("Hello " ug name)
